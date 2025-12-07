@@ -67,13 +67,6 @@ the-drafting-partner/
 1. Clone or download the repository
 2. Open `index.html` in a browser
 
-Or run a local server:
-
-```bash
-cd the-drafting-partner
-python3 -m http.server 8000
-```
-
 Then visit `http://localhost:8000`
 
 ## Configuration
@@ -83,7 +76,7 @@ Then visit `http://localhost:8000`
 To change the WhatsApp number, edit `script.js`:
 
 ```javascript
-const WHATSAPP_NUMBER = '917480896469'; // Change this
+const WHATSAPP_NUMBER = ''; // Change this
 ```
 
 Format: Country code + number (no + or spaces)
