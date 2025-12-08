@@ -89,12 +89,6 @@ Format: Country code + number (no + or spaces)
 - Edge (latest)
 - Mobile browsers (iOS Safari, Chrome for Android)
 
-## Contact
-
-**Piyush Anand**  
-Legal Drafting Expert  
-Delhi District Courts  
-Phone: +91 7480896469
 
 ---
 
